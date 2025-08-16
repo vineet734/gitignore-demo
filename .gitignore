@@ -7,4 +7,5 @@ temp.txt
 #ignore log directory
 logs/
 
-#ignore 
+#ignore logs.txt file
+logs.txt 
