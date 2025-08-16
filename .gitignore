@@ -1,0 +1,10 @@
+#ignore log file
+*.log
+
+#ignore temp file
+temp.txt
+
+#ignore log directory
+logs/
+
+#ignore 
